@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["marimo>=0.23.9", "numpy>=2.0", "matplotlib>=3.9", "pandas>=2.2", "scipy>=1.14", "sympy>=1.13", "urllib3>=2.2", "ipython"]
+# dependencies = ["marimo>=0.23.9", "numpy>=2.0", "matplotlib>=3.9", "pandas>=2.2", "scipy>=1.14", "sympy>=1.13", "readdata>=0.1.1", "ipython"]
 # ///
 
 import marimo
@@ -441,17 +441,13 @@ def _(mo):
 
 @app.cell(hide_code=True)
 def _():
-    try:
-        from notebook_resources import repo_file
-    except ModuleNotFoundError as _error:
-        if _error.name != "notebook_resources":
-            raise
-        raise ModuleNotFoundError(
-            "This notebook needs notebook_resources.py. Download it from:\n"
-            "https://raw.githubusercontent.com/BMClab/BMC/master/functions/notebook_resources.py\n"
-            "Save it in the same folder as this notebook, then rerun this cell.",
-            name="notebook_resources",
-        ) from None
+    from functools import partial as _partial
+    from readdata import repo_file as _repo_file
+
+    repo_file = _partial(
+        _repo_file,
+        base_url="https://raw.githubusercontent.com/BMClab/BMC/master/",
+    )
     return (repo_file,)
 
 

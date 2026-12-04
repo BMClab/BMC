@@ -67,12 +67,11 @@ MPLBACKEND=Agg uv run python /tmp/flat.py   # clean = exit 0, only Agg "cannot b
 
 - Tutorial notebooks follow a prose-first teaching structure:
   title/author → "How to use" → guiding questions / challenges → worked examples → references.
-- Import the shared `repo_file` resolver from `functions/notebook_resources.py`;
-  do not embed copies in notebooks. Marimo's `pythonpath` is configured centrally.
-  Keep the import cell after the opening title/authors, How to use and Python
-  setup cells. Its missing-helper error must give the download URL, say to save
-  `notebook_resources.py` beside the downloaded notebook, and explain how to retry.
-  Preserve errors for missing dependencies inside an existing helper.
+- Import `repo_file` from the PyPI package `readdata` (bound via `functools.partial` to
+  `base_url="https://raw.githubusercontent.com/BMClab/BMC/master/"`) and declare
+  `"readdata>=0.1.1"` in the notebook's PEP 723 script dependencies. Keep the setup cell
+  after the opening title/authors, How to use and Python setup cells. Do not embed local
+  copies of the file fetcher in notebooks.
 - Use `/// details | Title` inside `mo.md` for fixed written solutions, hints, and
   explanations, including equations, lists, code examples, and hand-written Markdown
   tables. Keep the title and body in the Markdown string; avoid raw HTML

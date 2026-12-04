@@ -42,6 +42,7 @@ dependencies = [
     { name = "optcutfreq" },
     { name = "pandas" },
     { name = "psd2" },
+    { name = "readdata" },
     { name = "ruff" },
     { name = "scipy" },
     { name = "seaborn" },
@@ -49,7 +50,6 @@ dependencies = [
     { name = "sympy" },
     { name = "tnorma" },
     { name = "uncertainties" },
-    { name = "urllib3" },
     { name = "watermark" },
     { name = "xarray" },
 ]
@@ -70,6 +70,7 @@ requires-dist = [
     { name = "optcutfreq", specifier = ">=0.0.10" },
     { name = "pandas", specifier = ">=3.0.3" },
     { name = "psd2", specifier = ">=0.0.5" },
+    { name = "readdata", specifier = ">=0.1.1" },
     { name = "ruff", specifier = ">=0.15.16" },
     { name = "scipy", specifier = ">=1.17.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
@@ -77,7 +78,6 @@ requires-dist = [
     { name = "sympy", specifier = ">=1.14.0" },
     { name = "tnorma", specifier = ">=0.0.3" },
     { name = "uncertainties", specifier = ">=3.2.3" },
-    { name = "urllib3", specifier = ">=2.2" },
     { name = "watermark", specifier = ">=2.6.0" },
     { name = "xarray", specifier = ">=2026.9.0" },
 ]
@@ -1036,6 +1036,18 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/c4/59/a5f38970f9bf07cee96128de79590bb354917914a9be11272cfc7ff26af0/pyzmq-27.1.0-cp314-cp314t-win32.whl", hash = "sha256:1f0b2a577fd770aa6f053211a55d1c47901f4d537389a034c690291485e5fe92", size = 587472, upload-time = "2025-09-08T23:08:58.18Z" },
     { url = "https://files.pythonhosted.org/packages/70/d8/78b1bad170f93fcf5e3536e70e8fadac55030002275c9a29e8f5719185de/pyzmq-27.1.0-cp314-cp314t-win_amd64.whl", hash = "sha256:19c9468ae0437f8074af379e986c5d3d7d7bfe033506af442e8c879732bedbe0", size = 661401, upload-time = "2025-09-08T23:08:59.802Z" },
     { url = "https://files.pythonhosted.org/packages/81/d6/4bfbb40c9a0b42fc53c7cf442f6385db70b40f74a783130c5d0a5aa62228/pyzmq-27.1.0-cp314-cp314t-win_arm64.whl", hash = "sha256:dc5dbf68a7857b59473f7df42650c621d7e8923fb03fa74a526890f4d33cc4d7", size = 575170, upload-time = "2025-09-08T23:09:01.418Z" },
+]
+
+[[package]]
+name = "readdata"
+version = "0.1.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "urllib3" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/01/73/07dee4a35f83c16d1b0f2a1bc71cd8b0a107c28af30906d9354c63f2bcb7/readdata-0.1.1.tar.gz", hash = "sha256:6679f548b9a842c73943ac9aa35560846cd0749455e308ebf2b83f83912f4f02", size = 18080, upload-time = "2026-12-04T10:50:57.52Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fa/1c/328d5190fe22b9625670643f2f30acfe785569e716f701852bba4120cd6a/readdata-0.1.1-py3-none-any.whl", hash = "sha256:65370bdb117924336b5c75991efb2ccd69b20a5123d19bc031193d4011f57889", size = 12477, upload-time = "2026-12-04T10:50:56.366Z" },
 ]
 
 [[package]]

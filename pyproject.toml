@@ -12,6 +12,7 @@ dependencies = [
     "optcutfreq>=0.0.10",
     "pandas>=3.0.3",
     "psd2>=0.0.5",
+    "readdata>=0.1.1",
     "ruff>=0.15.16",
     "scipy>=1.17.1",
     "seaborn>=0.13.2",
@@ -19,7 +20,6 @@ dependencies = [
     "sympy>=1.14.0",
     "tnorma>=0.0.3",
     "uncertainties>=3.2.3",
-    "urllib3>=2.2",
     "watermark>=2.6.0",
     "xarray>=2026.9.0",
 ]

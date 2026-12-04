@@ -58,11 +58,6 @@ than a Python runtime. Expandable solutions work, while controls that require
 Python cannot recompute results. The **Edit in browser**, **Open in molab** and **Open in marimo.app** links
 open the same notebook in interactive mode. **Download .py** saves the exact Python
 source included with the static page, including when opened locally. The header
-also offers **Download helper** for notebooks that import `notebook_resources`.
-It saves the exact shared `notebook_resources.py`; place it beside a downloaded
-notebook and rerun the import cell if the notebook reports a missing helper.
-The helper's error message includes a direct source URL as another way to obtain
-the file. The header
 centers all navigation links and uses the notebook's active theme colors and text font. Reading the static pages needs neither execution service;
 the marimo display assets from a CDN and linked external media still need an
 Internet connection. These saved pages are distinct from the editable WASM exports below.
@@ -76,16 +71,11 @@ does not prove that every intended display is visible.
 
 ### Shared repository resources
 
-`functions/notebook_resources.py` supplies `repo_file` through an ordinary Python
-import. `[tool.marimo.runtime]` in `pyproject.toml` adds `functions` to marimo's
-module search path. Keep the implementation in that file; do not synchronize
-copies into notebooks. Its local lookup and cached remote downloads also work
-when the helper is saved beside a notebook opened outside the repository.
-
-The native directory WASM exporter bundles the imported module into a wheel.
-Preserve `public/wheels` alongside the frontend assets when publishing the
-editable export. Changing the shared helper invalidates the saved snapshots;
-run the exporter without notebook arguments to refresh the collection.
+Notebooks resolve repository assets with `repo_file` from the [`readdata`](https://pypi.org/project/readdata/)
+PyPI package (declared in `pyproject.toml` and each notebook's PEP 723 metadata).
+Local files take precedence when running inside a checkout, and standalone or browser
+(Pyodide/WASM, `marimo.app`, `molab`) runs automatically fetch and cache assets from
+GitHub without needing a separate helper file.
 
 ### Expandable content
 
