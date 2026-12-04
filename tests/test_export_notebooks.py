@@ -210,9 +210,9 @@ class ExportUpdateTests(unittest.TestCase):
         self.source.write_text(
             "import marimo\napp = marimo.App()\n"
             "@app.cell\ndef _():\n"
-            "    from functools import partial as _partial\n"
             "    from readdata import repo_file as _repo_file\n"
-            '    repo_file = _partial(_repo_file, base_url="https://raw.githubusercontent.com/BMClab/BMC/master/")\n'
+            '    def repo_file(path, base_url="https://raw.githubusercontent.com/BMClab/BMC/master/"):\n'
+            "        return _repo_file(path, base_url=base_url)\n"
             "    return (repo_file,)\n"
         )
         with patch.object(exporter.subprocess, "run", side_effect=self.fake_export):

@@ -667,13 +667,11 @@ def _(mo):
 
 @app.cell
 def _():
-    from functools import partial as _partial
     from readdata import repo_file as _repo_file
 
-    repo_file = _partial(
-        _repo_file,
-        base_url="https://raw.githubusercontent.com/BMClab/BMC/master/",
-    )
+    def repo_file(path, base_url="https://raw.githubusercontent.com/BMClab/BMC/master/"):
+        return _repo_file(path, base_url=base_url)
+
     return (repo_file,)
 
 

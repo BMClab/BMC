@@ -67,9 +67,9 @@ MPLBACKEND=Agg uv run python /tmp/flat.py   # clean = exit 0, only Agg "cannot b
 
 - Tutorial notebooks follow a prose-first teaching structure:
   title/author → "How to use" → guiding questions / challenges → worked examples → references.
-- Import `repo_file` from the PyPI package `readdata` (bound via `functools.partial` to
-  `base_url="https://raw.githubusercontent.com/BMClab/BMC/master/"`) and declare
-  `"readdata>=0.1.1"` in the notebook's PEP 723 script dependencies. Keep the setup cell
+- Import `repo_file` from the PyPI package `readdata` (`from readdata import repo_file as _repo_file`
+  wrapped in a plain `def repo_file(path, base_url="https://raw.githubusercontent.com/BMClab/BMC/master/"):`)
+  and declare `"readdata>=0.1.1"` in the notebook's PEP 723 script dependencies. Keep the setup cell
   visible (`@app.cell`, not `hide_code=True`) after the opening title/authors, How to use
   and Python setup cells. Do not embed local copies of the file fetcher in notebooks.
 - Avoid `hide_code=True` on executable Python code cells so students can see everything

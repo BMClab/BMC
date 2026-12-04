@@ -4,20 +4,20 @@
   "notebooks": [
     {
       "source": "notebooks/amti_bsf_file.py",
-      "source_sha256": "5dbb5f50305783046c9953a94950aa7cbf04f7f9b27044a7a33887a15b60cb13",
+      "source_sha256": "5d79005363cbe844ec48f41db82178294f4c59fa8ca892467331e18b9c414e6e",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "amti_bsf_file.html",
-      "html_sha256": "011305af44b0a45358b8a09a0d0dbf9482d9036fc8e2517205f1d68265860146",
+      "html_sha256": "a2f54c1114169c804059d5fb934b830b1b2067b67dfda0b2a147a1b55c3a9190",
       "native_export": "passed",
       "cells": 20,
       "cells_with_saved_figures": 1
     },
     {
       "source": "notebooks/angular_velocity_3d.py",
-      "source_sha256": "60d27e5db3cb1eae88d57772e1ee8b60d6e09df677d424e6dd1b3e287cbb6b6f",
+      "source_sha256": "6fb5e54f2c068b349828aa0e80ad8f9d586be10eb5db54ac6c620aa6be56bd1b",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "angular_velocity_3d.html",
-      "html_sha256": "9a1ec459869b3fb416c68e8354db5a0834323502278bb3a1ec0000abefaad6f1",
+      "html_sha256": "ff49bffc6ae762f37ba75e3c0def24c1f20389827e3fe0d2cc5c0dc9ef4bbd77",
       "native_export": "passed",
       "cells": 75,
       "cells_with_saved_figures": 3
@@ -64,10 +64,10 @@
     },
     {
       "source": "notebooks/body_segment_parameters.py",
-      "source_sha256": "8cbe310017c4a72ea9e1a4572a261755df757ca83ef8387d5a06b8685c92528f",
+      "source_sha256": "e13bc60d174b7438bc0f86eb456e5fb7984663d391aa11c90debc3681a16d08d",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "body_segment_parameters.html",
-      "html_sha256": "ddcc6f02e88c47d25b66311675620301eced85c7670c5e6a8e2112dde82ce993",
+      "html_sha256": "ec20132763af2d1c9d6fc8923e342ab6cf87e2bc46d603f438c13275383a0649",
       "native_export": "passed",
       "cells": 48,
       "cells_with_saved_figures": 1
@@ -84,10 +84,10 @@
     },
     {
       "source": "notebooks/ch2_viscoelastic_models.py",
-      "source_sha256": "841a7b93e0fcf4cec80876b3141e9a9a84b47ccf36158184355f6f8234a1be65",
+      "source_sha256": "f58d372ae7b5301da498d0f397c6f9ec2b9cc52a4d7116b35d2dae2e43392808",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "ch2_viscoelastic_models.html",
-      "html_sha256": "40bc56057ecfa73f4e74e640ab44fa201dab729332226b812bd0c2d0ddea522f",
+      "html_sha256": "b455bfce69ba988cb17e638d183106b41c112b026ed3b431eb3a01940a1b4cab",
       "native_export": "passed",
       "cells": 39,
       "cells_with_saved_figures": 6
@@ -104,20 +104,20 @@
     },
     {
       "source": "notebooks/confidence_prediction_intervals.py",
-      "source_sha256": "438b725e351a78d935a3e889b091e3c547f9dd45d41d9b5957a7b02a24b824be",
+      "source_sha256": "be5b31f32a2486b1ae94bf8452296222b449eb2aed4f7c87316837237b497def",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "confidence_prediction_intervals.html",
-      "html_sha256": "baba9da8ae814014c44a2fa4c533ad8f07ae4623c689acd231b0e4da547313f8",
+      "html_sha256": "1500ba3ac699439de785cabab7fd401943cd2bd9391457849b6a2fffe25abb1c",
       "native_export": "passed",
       "cells": 44,
       "cells_with_saved_figures": 6
     },
     {
       "source": "notebooks/coordinate_system.py",
-      "source_sha256": "ca6aff8bc509d749ddbb9f5479bf8f2b4fc7c6fcadb1828292525ec551adfcda",
+      "source_sha256": "e59c89324a66cd5fc720891d02f58fee4d6d0eea75a1fac29751f2bc64ede42c",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "coordinate_system.html",
-      "html_sha256": "47fe0c49b1de54fe3ac2756e0652bf517ad2033311e7a2c11323c92094773512",
+      "html_sha256": "0d8f011fce088005a91f2c9180fcbc30b62a03247c40f5140b842e7bae3c388e",
       "native_export": "passed",
       "cells": 65,
       "cells_with_saved_figures": 3
@@ -134,10 +134,10 @@
     },
     {
       "source": "notebooks/data_filtering.py",
-      "source_sha256": "a5cb32ecf5ac577469b755bad97705dab75292aed86c81b8a7ec28107bb1204a",
+      "source_sha256": "75214bd9104dfddfbb121cac9d063c87b050866abd2ae4812424ee635471a624",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "data_filtering.html",
-      "html_sha256": "8503e5af36542b5c708add748bbf676138c6f8498b273ee12fce60fcfe11bf27",
+      "html_sha256": "41a520eaf12a3655ccb2d0b2af2b7e297b2e08872fc45b2253058a3eab707436",
       "native_export": "passed",
       "cells": 93,
       "cells_with_saved_figures": 15
@@ -154,10 +154,10 @@
     },
     {
       "source": "notebooks/electromyography.py",
-      "source_sha256": "73df2b7c82382d158b616b4a45a87c77823ec5a6e2ec2d40b2457ade9f5c82c1",
+      "source_sha256": "5ee1bf2db21b38a2747fa2d8225124fe091ac16e788e014f072c33a3eba8410a",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "electromyography.html",
-      "html_sha256": "6ceb88188e407495ce2f3b2405737e5b4784a787f73d2d1c6dee76d266fadb7a",
+      "html_sha256": "c250930bf557698cbb0c5579890c619fdf57c5f13d11fe393246d5af0ace4095",
       "native_export": "passed",
       "cells": 73,
       "cells_with_saved_figures": 11
@@ -214,20 +214,20 @@
     },
     {
       "source": "notebooks/fourier_series.py",
-      "source_sha256": "5bade96a7113c32af9c92eb6beb1e5fe440d1b0be88a672c8142eb2152ac2c6b",
+      "source_sha256": "5e1073998739ac81f9c536fa59e155bb55832c68065b4b550c0976292d2e07d0",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "fourier_series.html",
-      "html_sha256": "1b6fc5951be58d98b935b4981c9e5edee18209bbef789227b305737f6639650c",
+      "html_sha256": "6b92de8596e3e00f9f8b1b8a9740c03e87436051b8740cfc7c462aec461abdaf",
       "native_export": "passed",
       "cells": 52,
       "cells_with_saved_figures": 6
     },
     {
       "source": "notebooks/fourier_transform.py",
-      "source_sha256": "073ecd7634e085d1c9cf8e58bd11eb936995b8ef361f20b875dfa0239c0c0405",
+      "source_sha256": "4222dd8f21806cc460db7293acfade8d45f77a5d2eedb8b09b198b12856d20cc",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "fourier_transform.html",
-      "html_sha256": "98fbac197bd8df266c2d7d28072b958d2ff6552edbc6bedbff7c4e8c0760329f",
+      "html_sha256": "e7db486c1accfdcb11fe308cb0ae5e04e77fba3349bb186b68675525a60f919b",
       "native_export": "passed",
       "cells": 55,
       "cells_with_saved_figures": 13
@@ -254,30 +254,30 @@
     },
     {
       "source": "notebooks/gait_analysis_2d.py",
-      "source_sha256": "3585b5cf902cf38d1fa551223c6d736fac51212664a50bd239e8afe1f4181ee5",
+      "source_sha256": "586ad583c31b285453d158e86130ab5f8da7f2198233c98a13ff1628e993ac0a",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "gait_analysis_2d.html",
-      "html_sha256": "17058c69709f8482c7e6371f681949ff876fc04a00b310cc19fd52b550cddbdb",
+      "html_sha256": "94283601f0872f32b9de4369f06f46b7c6f6df84c1d6fd5caaf7ca4039aff6cc",
       "native_export": "passed",
       "cells": 57,
       "cells_with_saved_figures": 6
     },
     {
       "source": "notebooks/iep.py",
-      "source_sha256": "5556d97ba7f74df931bf4c7f6206cfcbcea4b766765303e11aebc749ef7b5850",
+      "source_sha256": "f7e01f95a1815313b6772933a4fe36d99bcd4f4eb158ad929d49b4fa78b90b53",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "iep.html",
-      "html_sha256": "af93fbc32fed2c1d4ad1e77398680fe7a03146d6986d5f96508a1e6c277aa937",
+      "html_sha256": "71f5e169c01e6fae983e5985df3a224d5c84c1c0359f6bc3bf7da7733e8137e9",
       "native_export": "passed",
       "cells": 52,
       "cells_with_saved_figures": 8
     },
     {
       "source": "notebooks/ip_model.py",
-      "source_sha256": "05d1d720f9b78eb967f2b42e1f506ebcf69fefe0db513a73a267f89c1d9cbc29",
+      "source_sha256": "a5a5942dea03d4156d2de3b349f92db259068ca6d7b7ea840967d1a6c89309e3",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "ip_model.html",
-      "html_sha256": "b3019833ee5570b0df83bd3a3d7ef0a509e127c77920fcd0439963900340873e",
+      "html_sha256": "d7fd9f207023a8eb544b1edb90142a4650848eec9da265e59200a5fa27a551cf",
       "native_export": "passed",
       "cells": 30,
       "cells_with_saved_figures": 1
@@ -294,10 +294,10 @@
     },
     {
       "source": "notebooks/kinematics_angular_2d.py",
-      "source_sha256": "31f97ecfe66e2a3f533d621673e51e6c99d8244c75df12d39a431e535eebcce9",
+      "source_sha256": "c3b389fd942ce2b313d9a521baed23355025f20af2bd2085e9b0e1a1a1fa56f2",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "kinematics_angular_2d.html",
-      "html_sha256": "8e58999e420096e2f183151b5c157c5a238202dd74467ba4f7c115e6db1a62c5",
+      "html_sha256": "4c3d5003d3f6d2094dc6fa20cc9e9a763674a3b6f70d78983209a56915a97470",
       "native_export": "passed",
       "cells": 50,
       "cells_with_saved_figures": 7
@@ -324,10 +324,10 @@
     },
     {
       "source": "notebooks/kinetics_3d_rigid_body.py",
-      "source_sha256": "80609c7c88c7e43572f0cb60675e5703729a827540aaeed6c5e86474321bdea5",
+      "source_sha256": "0923ff54883d99a6aba2ed204a6f35ebf430d30ed1019e8088da8df8c7c8b556",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "kinetics_3d_rigid_body.html",
-      "html_sha256": "cbd8515f7e428bded971f765cdc96c8d652a88ab0f4e0e2ba38f4ead1a62b384",
+      "html_sha256": "09097b6b09517deaf57c8dd6021a5859fed46b896af102e7273859fb5c1bbb0a",
       "native_export": "passed",
       "cells": 76,
       "cells_with_saved_figures": 4
@@ -344,30 +344,30 @@
     },
     {
       "source": "notebooks/kistler_force_plate_calculation.py",
-      "source_sha256": "6d1913abab4ff24c67991b8dee128caae9704325384004b8b45ae4faddfa9bda",
+      "source_sha256": "9c3991fd79640d2ddc27c7af57683c5ad7e0b4641523c6f738cd28df2a51d898",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "kistler_force_plate_calculation.html",
-      "html_sha256": "bab5affa2c4ccb6a3a70a51551a32bc190c8593ef52693ec18e2033266cf01c7",
+      "html_sha256": "f412a4e8da191e53edaf7bd5dd14d9bf74e727196cd29e22828394da835dc158",
       "native_export": "passed",
       "cells": 18,
       "cells_with_saved_figures": 1
     },
     {
       "source": "notebooks/lab_acel_gravidade.py",
-      "source_sha256": "f6bf67114e10ffde083ba7745f738c5cded50d998442e6ff6caaa07ae5d14094",
+      "source_sha256": "e09a9ad2c6e8cf95837accfa7f39dc1e573dcfd95a90318b11d7d0c1fae823b7",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "lab_acel_gravidade.html",
-      "html_sha256": "35e396662c3044c7162c2f1c30b2d1ed5b60c0e3afb84fb92a89b93d6bcf7da6",
+      "html_sha256": "aa88be71dfd8aff507c4068c07294f31cab6b4a43d09d44f4b845b2546b1577f",
       "native_export": "passed",
       "cells": 54,
       "cells_with_saved_figures": 12
     },
     {
       "source": "notebooks/lab_filtros.py",
-      "source_sha256": "93adf4335899eadf5fde7b5dcda6620f6c63e7c3d4afd92a5bc7a00ff802ad10",
+      "source_sha256": "dc973fd46caed0bde502067e73617f125f430739c8748c3b17c93521ac0f380c",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "lab_filtros.html",
-      "html_sha256": "318b7cbf7c07dca13ed6c97d74512e2181a8b0c702713b438c2b9849bad76615",
+      "html_sha256": "aacee315879b38fda79799c1481a9418ebd08c4b8baf142603f47d313f221e3f",
       "native_export": "passed",
       "cells": 54,
       "cells_with_saved_figures": 12
@@ -424,10 +424,10 @@
     },
     {
       "source": "notebooks/multibody_dynamics.py",
-      "source_sha256": "524d0a54e2a1d19dab11e21b4ae284b6787173fb933a0fb9a7d1181fd46fcf86",
+      "source_sha256": "b84ac7c481811aefd044d0bf74c6311cc3a5d7e778614d964e7b01e2a72fde9e",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "multibody_dynamics.html",
-      "html_sha256": "9b0482958ace8888b202e40e178b231071ae748fe7ddc2e0db709ed6f355f2d3",
+      "html_sha256": "9102b2195c061f3f302297818899d5f67da4004b6b9034abc4edccad58e6e8bd",
       "native_export": "passed",
       "cells": 97,
       "cells_with_saved_figures": 6
@@ -454,20 +454,20 @@
     },
     {
       "source": "notebooks/muscle_simulation.py",
-      "source_sha256": "8338931e1e3a70df2417162149c72dfdaf280b17fe4afcc7b801291b3ebcde15",
+      "source_sha256": "b5a199644a5481de165c4846da9ef20d1c58116a751395fdf44767e92749ce5e",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "muscle_simulation.html",
-      "html_sha256": "d8be5c69a764bfa5cd4db10e0d241ca1d3a7c9a14d4fae31555e34c6922836d9",
+      "html_sha256": "28eef3eb8d19bd912bf6cbb34b148aea086933cbc0ead51643ed92c19a611af1",
       "native_export": "passed",
       "cells": 62,
       "cells_with_saved_figures": 10
     },
     {
       "source": "notebooks/musculoskeletal_modeling_simulation.py",
-      "source_sha256": "52cc236462fab0a655fdec135eb0529a7205867d9eaea5d96eccf27a297566f5",
+      "source_sha256": "a99abc6a813a3136d472660693db585c5b0ae4347a1a3f59351330122a85d8d5",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "musculoskeletal_modeling_simulation.html",
-      "html_sha256": "183c5d73edbd9cac9c76cd7a4e7eaff74bcd0ca85ed95c2569c8995645556313",
+      "html_sha256": "9456ac7ab2d866f71bc9448dd97358af55faa3d3814bf040fc2c55dd45f95519",
       "native_export": "passed",
       "cells": 51,
       "cells_with_saved_figures": 5
@@ -494,20 +494,20 @@
     },
     {
       "source": "notebooks/open_c3d_file.py",
-      "source_sha256": "3a5bcce284bedc698b7672e06f8fcc705d559987eefdb9d31f2b41474a58ba54",
+      "source_sha256": "fdc7d3e7cb12adbe7034c0aacf4ca9216083a188522010945b5a2768f0aa1d3f",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "open_c3d_file.html",
-      "html_sha256": "946e65fbd5f00d766ec14bc6894212e0ffc9055de5f5125fcbc896dfe7177ed6",
+      "html_sha256": "fad43ae7ce4b4b392974917a3945a95e48028261e40ce8cae7ac38e18b5a1e7e",
       "native_export": "passed",
       "cells": 33,
       "cells_with_saved_figures": 2
     },
     {
       "source": "notebooks/optimization.py",
-      "source_sha256": "417cf4fe9ac74a306a0962805f7250f02fd27a6538e671a26b04b1a6e61c3e1c",
+      "source_sha256": "e34ad163dbf26cddb01dc15ad8ec0ebaf3ef9f5a530c3f469cdd8656a2dfb537",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "optimization.html",
-      "html_sha256": "f5dfc7213609d4b55d0c02b10ced9a817c7f265b1dd67d0bd645c970600491cf",
+      "html_sha256": "32b8d603d6e1b4cd56795a3284ca5bfeece4007f865e0c76162ceb02e5775b5c",
       "native_export": "passed",
       "cells": 61,
       "cells_with_saved_figures": 2
@@ -524,10 +524,10 @@
     },
     {
       "source": "notebooks/pandas_data.py",
-      "source_sha256": "dce71c5094c2104ad7974771f07d37f8c1a8855fac50686a48e46ca4c5398649",
+      "source_sha256": "a5828fc564f835b49bf74c8b51989528159b670ec33c1198b4415f37556ec60a",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "pandas_data.html",
-      "html_sha256": "433dcdb6a9e523aae08ab615d634d91f248e6211be950234aaa7fc7489349b38",
+      "html_sha256": "c1c27ecddca4f8d71675efa8e8e5b499f9ad1238d3c8beed03a9a9f516e32e17",
       "native_export": "passed",
       "cells": 41,
       "cells_with_saved_figures": 4
@@ -564,10 +564,10 @@
     },
     {
       "source": "notebooks/prediction_ellipse_ellipsoid.py",
-      "source_sha256": "bf07c093816b6042df9bc9729a0ef67290dc5c52da50d8dbec90b486b94ca2d7",
+      "source_sha256": "5eff9f7beed85d1fc2574327735c8da3866b7fed0182358eff6ca8e15a5cafe6",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "prediction_ellipse_ellipsoid.html",
-      "html_sha256": "95345f319ccebf1f075858dcd1cb30dc59c0f42cfcd58e902ad97b950e507ace",
+      "html_sha256": "dfb7c174265d5e24c0b10413673af70f5b1014c859574120711ca9ddd6b8afd8",
       "native_export": "passed",
       "cells": 42,
       "cells_with_saved_figures": 8
@@ -634,10 +634,10 @@
     },
     {
       "source": "notebooks/read_c3d.py",
-      "source_sha256": "d3536bfc13103d7dee40663eee4116434e64ad9f7ea6593e7f841cc34c106823",
+      "source_sha256": "8a2480fb8bfdb353dea29f1756ea768202e44d922847cefbc0f167f7f3cb8211",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "read_c3d.html",
-      "html_sha256": "6404915a8aeee484a16e196ffe3eaf1ae2481d585e0fb0484cdbc2a1696917b9",
+      "html_sha256": "4c50c7dc4757e3e277244c597f4b6602567edb57be62634be600fbf4ade05766",
       "native_export": "passed",
       "cells": 27,
       "cells_with_saved_figures": 1
@@ -654,50 +654,50 @@
     },
     {
       "source": "notebooks/read_mac_ascii_files.py",
-      "source_sha256": "34b79dec72eb35668110ce3c3ad9fb381ffa726ee646dffd7f079c50688146b1",
+      "source_sha256": "c17d7980e984a509b7583fe5dd4b469f5ddd408d2679fe44dd15e1d34a9b32ec",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "read_mac_ascii_files.html",
-      "html_sha256": "5faba46ca1a036665e3c0714dbb599f076d760015baa65b11b28e9f509f64615",
+      "html_sha256": "dea68e01c1d57787611159c6c03e507f28cc3c04516ea8a509ebd1bd22dad7eb",
       "native_export": "passed",
       "cells": 37,
       "cells_with_saved_figures": 0
     },
     {
       "source": "notebooks/read_trc.py",
-      "source_sha256": "400a9f7d3a59ecfa1c15468791b41f0d68810c1405160807c5df281b439606ef",
+      "source_sha256": "fd335208feadaa45e31b327dc734bc5872864ee3f1bce1d3bb1d8d3424169b19",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "read_trc.html",
-      "html_sha256": "b085af5c3594795d6ff716a3d504f98bf0290fe63dfac76b174fe37686f66216",
+      "html_sha256": "5616236d1468a7f64b356eafe73596a52cb254d1c5f1a524d20190a990778cce",
       "native_export": "passed",
       "cells": 35,
       "cells_with_saved_figures": 0
     },
     {
       "source": "notebooks/read_trc_forces_files.py",
-      "source_sha256": "8f8e9323e37feffbc319974d6cc08cf13bbfc95a538e7818e65b73abc9da5577",
+      "source_sha256": "431f0e57a8cc4d0a7926dc0b9c5e606b9f23af13344779a2cdb714e3e187dd79",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "read_trc_forces_files.html",
-      "html_sha256": "7d30441d791158e408d0394d3f95f752e9134dc11c031f66421c728f521d8ed8",
+      "html_sha256": "8ebc1ee2a087d425d59c2e2d19385642557bc1e9a636352202fe86ff507dd2c5",
       "native_export": "passed",
       "cells": 39,
       "cells_with_saved_figures": 2
     },
     {
       "source": "notebooks/read_zebris_pressure_platform_ascii_files.py",
-      "source_sha256": "f96ed0303ddc6d82b8f2c090f631fd86400f1b108aaefd76ca5813c0960a4149",
+      "source_sha256": "b6b78781d20ee1b62302a5f995f906e0d747eb366e226a426b763963766094d7",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "read_zebris_pressure_platform_ascii_files.html",
-      "html_sha256": "cf18781d4f36b36c6f24c3d5a7f981771f4ed95063285cd4a06b6ea4e8c34ddf",
+      "html_sha256": "8a02c526ab16cedcc9f8871044ba800ccddd76cc497eda987731e2266d8d8ab8",
       "native_export": "passed",
       "cells": 34,
       "cells_with_saved_figures": 7
     },
     {
       "source": "notebooks/reference_frame.py",
-      "source_sha256": "c93cd02ca4b4ad324c39b17c6c0ddeaf722af345ec1980a055ae45c55e60058e",
+      "source_sha256": "cba12059d5d9527c612bccf00ed6a6df1e2019bb5386f932e169604b430f2b71",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "reference_frame.html",
-      "html_sha256": "7b212533962d695c03b53c46719405a848e2b5e0289f20b7d9272b852e8d05f6",
+      "html_sha256": "ceb203ced4eb6ec088725173e8277fd8b7749dd470dfdaa697721d0bbe7ee88c",
       "native_export": "passed",
       "cells": 92,
       "cells_with_saved_figures": 4
@@ -724,10 +724,10 @@
     },
     {
       "source": "notebooks/residual_analysis.py",
-      "source_sha256": "078209c54e178cf78d9194067113e3b7a5e47f41d779dd81ca70a07cb3483af9",
+      "source_sha256": "ca99a7ca9af080bd4c2579c4553c4caa5898bcd3d5abbd362b94d36025152190",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "residual_analysis.html",
-      "html_sha256": "6822e6a2dd78d1934d097747d75842141c7e9709fee1ee48369e680f2d182cd5",
+      "html_sha256": "3671e1658204cd8a78afe41eeaa67710bfe5cd5dadafdb8454d5966bf0302866",
       "native_export": "passed",
       "cells": 40,
       "cells_with_saved_figures": 6
@@ -744,10 +744,10 @@
     },
     {
       "source": "notebooks/signal_basic_properties.py",
-      "source_sha256": "ced53d7f0857cdf67bff70f7049dac4368f114b68d53527274d650286e866d4b",
+      "source_sha256": "117db3173519f1240fa59dbc145c960e200ccd4b54c58bd86b66475167d0c012",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "signal_basic_properties.html",
-      "html_sha256": "eeabc926db2900bc7c1062dd4f28099e4fcf794b1fb4e9e0cf05d410f1ea5baa",
+      "html_sha256": "270b843ae4b20df2adfd7e08fa49ab0088de02480b37ef3ca45331223718e452",
       "native_export": "passed",
       "cells": 65,
       "cells_with_saved_figures": 10
@@ -764,10 +764,10 @@
     },
     {
       "source": "notebooks/sistema_coordenadas.py",
-      "source_sha256": "3cc922959d5812639be9538af51781a43c1296d340f474c5ce628d7a5803f2f9",
+      "source_sha256": "cb5c1e67193c30db81e294d040cc85f8e7a4373188b46f9a12e583520b59a5fd",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "sistema_coordenadas.html",
-      "html_sha256": "214c75de91c6aef89aabcaf9b116e35cdec700c3d8a5c54e9635f50377206d1c",
+      "html_sha256": "dad7f2dd6fd6db9ba105f5253119eb999c324795a5d43f02abfdec6ea66c115f",
       "native_export": "passed",
       "cells": 75,
       "cells_with_saved_figures": 6
@@ -784,10 +784,10 @@
     },
     {
       "source": "notebooks/stabilography.py",
-      "source_sha256": "44f94218ff0d3da6ca4bec2878df8633c6704d4ab64809303942213915c053fd",
+      "source_sha256": "f9631a825f8dc6b653c550cbc070228bbe350bd53b41f0841a8b6001c4e3dcda",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "stabilography.html",
-      "html_sha256": "82c472f29ed6acdf7ba7cea86574c239d37a76e610a0c064fcf2bdea3bf7c88f",
+      "html_sha256": "464e6f0972e8aa67b3b483c4e17f7f45e75ddb7d0b29051b1d9c435e596d5a91",
       "native_export": "passed",
       "cells": 38,
       "cells_with_saved_figures": 4
@@ -814,10 +814,10 @@
     },
     {
       "source": "notebooks/svd_algorithm.py",
-      "source_sha256": "fb0f3d56ec6c51eda4c0d8c23a8d55821191e0dad822c39e567030b28063c620",
+      "source_sha256": "87e4f6275e09a12636d14b2abc6be410a2ef777e64d2ec0e2486ea88566f1d05",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "svd_algorithm.html",
-      "html_sha256": "4023f7b91e328c03feaa63fa11a69d1dfb7c1a894d47f401d8a01eaba9ed9b58",
+      "html_sha256": "da580aab8804ba5312b87f934d503f525efcb77060de044bdafb808c42ff6f9e",
       "native_export": "passed",
       "cells": 19,
       "cells_with_saved_figures": 0
@@ -844,10 +844,10 @@
     },
     {
       "source": "notebooks/transformation_3d.py",
-      "source_sha256": "07f9c6b4f15f8770df18483d8cc2309f54b36a5f706aeb167b15621434e9ffdd",
+      "source_sha256": "e009c5181dd6e352d9156204fba67451e67fdaa66b97a3cb11f27524692a2a74",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "transformation_3d.html",
-      "html_sha256": "a92b991069fec9ca4db0555ea4ba24f25ddf890005ea5d53ed3e275e417da813",
+      "html_sha256": "de275747845bbc142cfa4f2e1272b9a8e83fa9fab2ecf0391942457c31fa979b",
       "native_export": "passed",
       "cells": 141,
       "cells_with_saved_figures": 6
@@ -874,10 +874,10 @@
     },
     {
       "source": "notebooks/vertical_jump.py",
-      "source_sha256": "c833f3badf4503cc75d7c4f7754b9255d9b8204c76c0220c4919202f33a44391",
+      "source_sha256": "4e455768fc43bb2a8e60c0e81259f38c0db8bbb5acea83dfa06eeec91aa32827",
       "shared_inputs_sha256": "a403e1ff35090909458090e9e9a32e9170c2e6de4b3ae57fd3b34536f63815a9",
       "html": "vertical_jump.html",
-      "html_sha256": "40aee0c65b5c1fa9260718f06680a2a083a3001b8b6c534566e8cb44d03f920d",
+      "html_sha256": "3e003e383cbedfb5549a4551f056718a0605afea69cb74d5d54631cfc9506545",
       "native_export": "passed",
       "cells": 52,
       "cells_with_saved_figures": 3
