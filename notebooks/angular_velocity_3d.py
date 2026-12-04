@@ -142,7 +142,7 @@ def _(mo):
     return alpha_slider, beta_slider, gamma_slider
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     from functools import partial as _partial
     from readdata import repo_file as _repo_file

@@ -82,7 +82,7 @@ def _():
     return np, plt
 
 
-@app.cell(hide_code=True)
+@app.cell
 def _():
     from functools import partial as _partial
     from readdata import repo_file as _repo_file
