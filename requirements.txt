@@ -15,6 +15,6 @@ statsmodels>=0.14.6
 sympy>=1.14.0
 tnorma>=0.0.3
 uncertainties>=3.2.3
-urllib3>=2.2
+urllib3>=2.8.1
 watermark>=2.6.0
 xarray>=2026.9.0
